@@ -5,7 +5,6 @@ Script em Python que usa gspread e uma conta de serviço para:
 2. filtrar os alunos com status "Pendente";
 3. gravar o resultado em uma segunda aba ("Pendentes").
 
-Planilha: COLE_AQUI_O_LINK_DA_PLANILHA
 
 Observação: o arquivo de credenciais (credenciais.json) não está no
 repositório por segurança.
