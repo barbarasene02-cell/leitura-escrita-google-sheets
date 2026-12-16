@@ -8,3 +8,5 @@ Script em Python que usa gspread e uma conta de serviço para:
 
 Observação: o arquivo de credenciais (credenciais.json) não está no
 repositório por segurança.
+
+link: https://docs.google.com/spreadsheets/d/1YY5JrAFyM-dsmbdD2vTTzLBC3qg6mR1bNZzIlbVONKk/edit?usp=sharing
